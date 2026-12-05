@@ -27,6 +27,7 @@ If you like my projects and wish to see updates and new features, please conside
 [![ComfyUI-HuggingFace](https://img.shields.io/badge/ComfyUI--HuggingFace-blue?style=flat-square)](https://github.com/huchukato/ComfyUI-HuggingFace)
 [![ComfyUI-Rife-Tensorrt](https://img.shields.io/badge/ComfyUI--Rife--Tensorrt-blue?style=flat-square)](https://github.com/huchukato/ComfyUI-RIFE-TensorRT-Auto)
 [![stemify-audio-splitter](https://img.shields.io/badge/stemify--audio--splitter-blue?style=flat-square)](https://github.com/huchukato/stemify-audio-splitter)
+[![Join the ForgeHub Discord](https://discord.com/api/guilds/1578889783093231737/widget.png?style=banner2)](https://discord.gg/kFJ26Hvazm)
 
 [![buy-me-coffees](https://i.imgur.com/3MDbAtw.png)](https://buymeacoffee.com/huchukato)
 ---
